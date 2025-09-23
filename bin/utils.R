@@ -16,6 +16,7 @@
 #   - If adding new functions, document inline.
 ###############################################################################
 
+#' @export
 #' Log a message with a timestamp and level
 #'
 #' Prints a formatted log message to the console including a timestamp and a log level.
@@ -33,6 +34,7 @@ log_message <- function(msg, level = "INFO") {
   cat(sprintf("[%s] [%s] %s\n", timestamp, level, msg))
 }
 
+#' @export
 #' Plot a PDF and PNG of the same image
 #'
 #' Attempts to plot a PDF and PNG. If it fails, logs the error and stops.
