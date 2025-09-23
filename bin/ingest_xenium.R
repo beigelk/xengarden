@@ -30,7 +30,6 @@ suppressPackageStartupMessages({
   library(qs2)
   library(ggplot2)
   library(Seurat)
-  library(arrow)
 })
 
 # ─────────────────────────────────────────────────────────────────────────────
