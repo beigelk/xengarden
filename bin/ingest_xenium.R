@@ -8,12 +8,10 @@
 #
 # Example:            Rscript ingest_xenium.R \
 #                       --input_dir xenium_path/ \
-#                       --metadata_file metadata_file.tsv \
 #                       --output_file results/xenium_object.qs2 \
 #                       
 # Requirements:       R packages: optparse, tidyverse, future, qs2, ggplot2, Seurat, arrow
 # Inputs:             input_dir: Path to 10x Genomics Xenium output directory
-#                     metadata_file: Path to a file of metadata to be added to the Seurat object
 # Output:             output_file: R Seurat (v5) object saved as a qs2 file
 #
 # Notes:              This script is intended to be run inside a Docker container
