@@ -1,0 +1,13 @@
+# IDE files to ignore
+.idea
+.vscode
+
+# Ignore Nextflow runtime folders
+.nextflow/
+work/
+
+# Ignore logfiles
+*.log
+
+# Ignore R testing file
+testing.R
