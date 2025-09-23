@@ -8,6 +8,10 @@ work/
 
 # Ignore logfiles
 *.log
+*.log*
 
 # Ignore R testing file
 testing.R
+
+# Ignore default testing dir
+default_project
