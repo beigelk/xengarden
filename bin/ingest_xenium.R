@@ -111,3 +111,18 @@ tryCatch({
 # ─────────────────────────────────────────────────────────────────────────────
 # Save the Seurat object
 # ─────────────────────────────────────────────────────────────────────────────
+tryCatch({
+  xenium_obj = qs_save(
+    object = xenium_obj,
+    file = opt$output_file
+  )
+  end_time = Sys.time()
+  duration = difftime(end_time, start_time, units = "secs")
+  
+  log_message(sprintf("Xenium SeuratObject saved to file in %.2f seconds", as.numeric(duration)), level = "INFO")
+  
+}, error = function(e) {
+  log_message("Error when saving Xenium SeuratObject:", level = "ERROR")
+  log_message(e$message, level = "ERROR")
+  stop(e)
+})
