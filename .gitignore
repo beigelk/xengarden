@@ -11,3 +11,8 @@ work/
 
 # Ignore R testing file
 testing.R
+
+# Ignore data input and output folders
+test_data/
+output/
+data/
